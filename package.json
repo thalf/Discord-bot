@@ -3,7 +3,7 @@
   "type": "module",
   "private": true,
   "dependencies": {
-    "discord.js": "^14.28.1",
+    "discord.js": "^14.29.0",
     "dotenv": "^16.6.1",
     "express": "^5.2.1"
   },
